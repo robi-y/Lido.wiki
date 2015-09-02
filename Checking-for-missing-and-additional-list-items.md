@@ -26,3 +26,10 @@ it will appear in the feeds for:
  * Tom
  * Joe
  * Marina
+
+## Glossary
+
+> **Feed** - the list of messages a user got.
+>
+> **Blocked** - any user x in the system can mark any other user Y,<br/>
+> such that messages sent by y do not appear in x's feed.
